@@ -2,6 +2,7 @@
   "expo": {
     "name": "login-signup-app",
     "slug": "login-signup-app",
+    "scheme": "myapp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -14,16 +15,25 @@
     },
     "ios": {
       "supportsTablet": true
+
     },
     "android": {
+      "package": "com.sheharyar.loginsignup",
+      "googleServicesFile": "./android/google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "web": { "favicon": "./assets/favicon.png" },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-build-properties",
+        { "android": { "kotlinVersion": "1.8.22" } }
+      ],
+      "@react-native-firebase/app"   
+    ]
   }
 }

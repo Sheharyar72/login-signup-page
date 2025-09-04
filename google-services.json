@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "675138924788",
+    "project_id": "login-signup-app-effc8",
+    "storage_bucket": "login-signup-app-effc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675138924788:android:661359ea20de3de83c6ea1",
+        "android_client_info": {
+          "package_name": "com.sheharyar.loginsignup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7sMdOHpu6UCvphLl6GkDgVRFqwfK684E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
